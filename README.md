@@ -1,1 +1,2 @@
-# ReupTool
+Phần mềm hỗ trợ tải video và đăng lên GJW
+Hỗ trợ kiểm tra trùng, chỉnh sửa metadata, chỉnh sửa ảnh đơn giản, chụp ảnh từ video, dịch thuật AI,...
